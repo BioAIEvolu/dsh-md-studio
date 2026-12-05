@@ -16,6 +16,8 @@ The rendering engine ships with the plugin — **fully offline** · no document 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.2.2--rc.5-blue)](https://github.com/deepseek-ai/deepseek-harness)
 [![中文文档](https://img.shields.io/badge/docs-中文-green)](README.md)
+[![Issues](https://img.shields.io/github/issues/BioAIEvolu/dsh-md-studio?style=flat-square)](https://github.com/BioAIEvolu/dsh-md-studio/issues)
+[![Discussions](https://img.shields.io/github/discussions/BioAIEvolu/dsh-md-studio?style=flat-square)](https://github.com/BioAIEvolu/dsh-md-studio/discussions)
 
 If this project helps you, please consider giving it a ⭐ **Star** to help others discover it!
 
@@ -131,7 +133,14 @@ pnpm pack
 
 ## ⭐ Support
 
-If this plugin saves you time, please star the repo. Issues and PRs welcome — [中文文档](README.md).
+If this plugin saves you time, please star the repo.
+
+## 💬 Feedback and discussion
+
+- **Bugs and feature requests**: [GitHub Issues](https://github.com/BioAIEvolu/dsh-md-studio/issues/new/choose) (Bug and Feature forms included)
+- **Usage questions and discussion**: [Discussions](https://github.com/BioAIEvolu/dsh-md-studio/discussions)
+- **Contribution guide**: [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Pull requests**: documentation fixes, regression tests and rendering compatibility improvements are welcome; include verification results.
 
 ## License
 

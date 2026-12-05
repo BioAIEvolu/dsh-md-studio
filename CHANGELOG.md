@@ -2,6 +2,12 @@
 
 本项目所有显著变更都记录在此文件中。格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本遵循语义化版本。
 
+## [1.3.16] - 2026-12-05
+
+### Docs
+
+- Added Bug and Feature issue forms, a contribution guide, README feedback badges and a Discussions entry point so users can report problems with structured context.
+
 ## [1.3.15] - 2026-11-26
 
 ### 修复
