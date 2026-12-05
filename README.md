@@ -18,6 +18,8 @@ DSH 最完整的 Markdown 渲染插件。接管右侧文件预览 + 对话消息
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.2.2--rc.5-blue)](https://github.com/deepseek-ai/deepseek-harness)
 [![English](https://img.shields.io/badge/docs-English-green)](README.en.md)
+[![Issues](https://img.shields.io/github/issues/BioAIEvolu/dsh-md-studio?style=flat-square)](https://github.com/BioAIEvolu/dsh-md-studio/issues)
+[![Discussions](https://img.shields.io/github/discussions/BioAIEvolu/dsh-md-studio?style=flat-square)](https://github.com/BioAIEvolu/dsh-md-studio/discussions)
 
 如果这个项目帮到了你，请考虑 ⭐ **Star** 支持一下，让更多人发现它！
 
@@ -174,7 +176,14 @@ pnpm pack                     # 打包 dsh-md-studio-x.y.z.tgz
 
 ## ⭐ 支持项目
 
-如果这个插件帮你省掉了"改文档语法"和"切窗口看图"的时间，欢迎点个 Star；问题与需求请提 [Issue](https://github.com/BioAIEvolu/dsh-md-studio/issues)，PR 欢迎。
+如果这个插件帮你省掉了"改文档语法"和"切窗口看图"的时间，欢迎点个 Star。
+
+## 💬 反馈与讨论
+
+- **Bug 与功能建议**：[GitHub Issues](https://github.com/BioAIEvolu/dsh-md-studio/issues/new/choose)（已提供 Bug / Feature 模板）
+- **使用问题与讨论**：[Discussions](https://github.com/BioAIEvolu/dsh-md-studio/discussions)
+- **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
+- **提交 PR**：欢迎修复文档、补充测试和改进渲染兼容性，请在 PR 中附上验证结果。
 
 English documentation: [README.en.md](README.en.md)
 

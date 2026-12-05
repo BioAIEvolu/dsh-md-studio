@@ -1,0 +1,67 @@
+name: Bug 报告
+description: 报告一个可复现的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请搜索已有 Issue，并删除日志、截图和示例中的 token、密钥、个人路径等敏感信息。
+  - type: input
+    id: summary
+    attributes:
+      label: 问题摘要
+      description: 一句话说明发生了什么
+      placeholder: 例如：打开含 Mermaid 的文档后渲染失败
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本信息
+      description: 请填写 DSH 版本、插件版本和操作系统
+      placeholder: DSH 0.2.2-rc.5 / 插件 x.y.z / Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 尽量给出可重复的操作步骤
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      placeholder: 你原本希望发生什么？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      placeholder: 实际发生了什么？请附完整报错文本。
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 截图 / 最小示例
+      description: 可拖入截图或贴文本日志；不要包含密钥、token、个人路径。
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前检查
+      options:
+        - label: 我已搜索现有 Issue，确认不是重复问题
+          required: true
+        - label: 我已删除日志和截图中的敏感信息
+          required: true
