@@ -2,6 +2,18 @@
 
 本项目所有显著变更都记录在此文件中。格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本遵循语义化版本。
 
+## [Unreleased]
+
+### 变更
+
+- **自带 skill 改为 `ctx.skills.registerProvider` 注册**：`mds-diagram-design` 以包内 `skills/mds-diagram-design/SKILL.md` 为唯一来源（每次 catalog/load 现读），不再复制到 `~/.agents/skills/`，也不再覆盖用户本地修改；插件升级后技能自动是新版本。
+- 旧版本（≤1.3.16）遗留的未修改副本在启动时按已发布内容的 SHA-256 精确识别并清理；用户改过的副本保持不动，并写一条日志警告（它会覆盖内置版本，直至用户自行删除）。
+- 新增 `test/host-skills.mjs`（8 项断言，临时 HOME 隔离）并接入 CI。
+
+### 修复
+
+- 修复 #21：启动时静默覆盖用户技能副本、卸载后重建、升级不生效。
+
 ## [1.3.16] - 2026-12-05
 
 ### Docs

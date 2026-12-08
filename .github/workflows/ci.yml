@@ -36,5 +36,8 @@ jobs:
       - name: Runtime route security test
         run: node test/runtime-route.mjs
 
+      - name: Host skill provider test
+        run: node test/host-skills.mjs
+
       - name: Diagram contrast checker self-test
         run: node skills/mds-diagram-design/scripts/check-svg-contrast.mjs --self-test

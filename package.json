@@ -60,6 +60,7 @@
                     "test":  "node test/browser.mjs",
                     "test:route":  "node test/runtime-route.mjs",
                     "test:diagram":  "node skills/mds-diagram-design/scripts/check-svg-contrast.mjs --self-test",
+                    "test:host":  "node test/host-skills.mjs",
                     "screenshots":  "node test/screenshots.mjs"
                 },
     "dsh":  {
