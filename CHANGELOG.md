@@ -2,13 +2,14 @@
 
 本项目所有显著变更都记录在此文件中。格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本遵循语义化版本。
 
-## [Unreleased]
+## [1.3.17] - 2026-12-10
 
 ### 变更
 
 - **自带 skill 改为 `ctx.skills.registerProvider` 注册**：`mds-diagram-design` 以包内 `skills/mds-diagram-design/SKILL.md` 为唯一来源（每次 catalog/load 现读），不再复制到 `~/.agents/skills/`，也不再覆盖用户本地修改；插件升级后技能自动是新版本。
 - 旧版本（≤1.3.16）遗留的未修改副本在启动时按已发布内容的 SHA-256 精确识别并清理；用户改过的副本保持不动，并写一条日志警告（它会覆盖内置版本，直至用户自行删除）。
 - 新增 `test/host-skills.mjs`（8 项断言，临时 HOME 隔离）并接入 CI。
+- **`dsh-plugin-release-checklist` 技能升到 1.1**：新增「两份市场索引都要补同步」强制章节（索引① 插件仓库、索引② 已归档的 `dsh-plugin-market` 解档→fetch→补条目→push→再归档→cache-buster 复核）、`publishTimestamp` 取 npm `time` 的硬规则、幂等追加脚本模板，常见问题表补 403 归档只读 / non-fast-forward / raw 缓存 / 漏更新索引② 四类症状；合并此前只存在于安装副本的「GitHub 写操作前查重」章节，源码与安装副本收敛。
 
 ### 修复
 

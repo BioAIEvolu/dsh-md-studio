@@ -49,7 +49,7 @@ const index = {
       },
       versions: [
         {
-          version: "1.3.14",
+          version: "1.3.17",
           publishTimestamp: Math.floor(Date.now() / 1000),
           source: {
             type: "npm",
